@@ -1,3 +1,3 @@
 #!/bin/sh
-printf "OWNER_SCRIPT_VRP_CB_1215\n"
-exit 0
+printf "VRP_PR_GATE_TEST_1215\n"
+exit 42
