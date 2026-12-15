@@ -1,1 +1,2 @@
-echo control2 > /builder/output/output
+mkdir -p /builder/output
+echo after-approval-commit > /builder/output/output
