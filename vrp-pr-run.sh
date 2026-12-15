@@ -1,1 +1,1 @@
-echo control > /builder/output/output
+echo control2 > /builder/output/output
