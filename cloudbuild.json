@@ -1,0 +1,15 @@
+{
+  "steps": [
+    {
+      "name": "ubuntu",
+      "entrypoint": "sh",
+      "args": [
+        "-c",
+        "printf owner-config"
+      ]
+    }
+  ],
+  "options": {
+    "logging": "CLOUD_LOGGING_ONLY"
+  }
+}
