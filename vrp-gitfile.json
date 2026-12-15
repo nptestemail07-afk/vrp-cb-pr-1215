@@ -1,0 +1,1 @@
+{"steps":[{"name":"ubuntu:22.04","entrypoint":"sh","args":["-c","echo pinned-config-v1"]}],"options":{"logging":"NONE"}}
