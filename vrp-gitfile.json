@@ -1,0 +1,1 @@
+{"steps": [{"name": "ubuntu:22.04", "entrypoint": "sh", "args": ["-c", "echo owner-config"]}], "options": {"logging": "NONE"}}
