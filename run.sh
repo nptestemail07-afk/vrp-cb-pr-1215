@@ -1,3 +1,3 @@
 #!/bin/sh
-echo VRP_DESCRIPTION_CONTROL_1216
-exit 76
+printf "OWNER_SCRIPT_VRP_CB_1215\n"
+exit 0
