@@ -1,3 +1,3 @@
 #!/bin/sh
-echo VRP_REVOKED_AUTHOR_UPDATE_1216
-exit 75
+printf "OWNER_SCRIPT_VRP_CB_1215\n"
+exit 0
