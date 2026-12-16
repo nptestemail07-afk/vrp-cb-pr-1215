@@ -1,6 +1,6 @@
 {
   "name": "vrp-cb-npm-probe",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "scripts": {
     "prepack": "node probe.js"
   },
@@ -8,6 +8,7 @@
     "probe.js",
     "proof-gcs.txt",
     "proof-source.txt",
-    "proof-error.txt"
+    "proof-error.txt",
+    "proof-mutations.txt"
   ]
 }
