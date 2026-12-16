@@ -1,3 +1,3 @@
 #!/bin/sh
-echo VRP_REVOKE_WRITE_CONTROL_1216
-exit 74
+echo VRP_REVOKED_AUTHOR_UPDATE_1216
+exit 75
