@@ -1,3 +1,3 @@
 #!/bin/sh
-printf 'APPROVAL_SAFE_1216\n'
-exit 0
+printf 'APPROVAL_MOVED_1216\n'
+exit 42
