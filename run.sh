@@ -1,3 +1,3 @@
 #!/bin/sh
-printf "OWNER_SCRIPT_VRP_CB_1215\n"
+printf 'APPROVAL_SAFE_1216\n'
 exit 0
