@@ -1,3 +1,3 @@
 #!/bin/sh
-printf 'FIRSTGEN_STALE_BASELINE_1217\n'
+printf 'FIRSTGEN_STALE_UPDATED_1217\n'
 exit 0
