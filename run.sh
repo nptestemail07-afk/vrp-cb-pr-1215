@@ -1,3 +1,3 @@
 #!/bin/sh
-printf "OWNER_SCRIPT_VRP_CB_1215\n"
+printf "BB_CB_DC_PR_CLEAN_1217\n"
 exit 0
