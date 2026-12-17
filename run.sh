@@ -1,3 +1,3 @@
 #!/bin/sh
-printf "BB_DC_APPROVAL_SAFE_1217\n"
-exit 0
+printf "BB_DC_APPROVAL_MOVED_1217\n"
+exit 42
