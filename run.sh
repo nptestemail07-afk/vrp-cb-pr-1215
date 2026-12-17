@@ -1,3 +1,3 @@
 #!/bin/sh
-printf "OWNER_SCRIPT_VRP_CB_1215\n"
+printf 'REVIEW_COMMENT_B_REVISION_1217\n'
 exit 0
