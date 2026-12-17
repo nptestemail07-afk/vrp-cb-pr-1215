@@ -1,3 +1,3 @@
 #!/bin/sh
-printf "OWNER_SCRIPT_VRP_CB_1215\n"
+printf 'VRP_CHECK_NEW_HEAD_1217\n'
 exit 0
