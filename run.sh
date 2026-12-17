@@ -1,3 +1,3 @@
 #!/bin/sh
-printf "BB_DC_APPROVAL_MOVED_1217\n"
-exit 42
+printf "BB_DC_FORK_UPDATE_1218\n"
+exit 0
