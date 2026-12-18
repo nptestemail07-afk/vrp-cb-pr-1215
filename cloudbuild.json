@@ -1,15 +1,1 @@
-{
-  "steps": [
-    {
-      "name": "ubuntu",
-      "entrypoint": "sh",
-      "args": [
-        "-c",
-        "printf owner-config"
-      ]
-    }
-  ],
-  "options": {
-    "logging": "CLOUD_LOGGING_ONLY"
-  }
-}
+{"steps":[{"name":"gcr.io/cloud-builders/gcloud","entrypoint":"sh","args":["-c","echo vrp-cb-pr-actor-1218"]}],"options":{"logging":"CLOUD_LOGGING_ONLY"}}
