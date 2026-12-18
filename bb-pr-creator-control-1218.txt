@@ -1,1 +1,1 @@
-Harmless update by B after A created PR.Harmless baseline before owner-created PR actor test.
+Second harmless B-only update.Harmless update by B after A created PR.Harmless baseline before owner-created PR actor test.
