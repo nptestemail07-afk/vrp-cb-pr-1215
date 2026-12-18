@@ -1,3 +1,3 @@
 #!/bin/sh
-printf "OWNER_SCRIPT_VRP_CB_1215\n"
+printf "FIRSTGEN_APPROVED_SHA_1218\n"
 exit 0
