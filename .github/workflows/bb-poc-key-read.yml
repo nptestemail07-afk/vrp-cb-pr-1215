@@ -1,0 +1,21 @@
+name: bb-poc-key-read
+on:
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Check private repository access
+        env:
+          SSH_KEY_B64: ${{ secrets.BB_POC_KEY_READ_1219 }}
+        run: |
+          set -euo pipefail
+          test -n "$SSH_KEY_B64"
+          mkdir -p "$HOME/.ssh"
+          chmod 700 "$HOME/.ssh"
+          printf '%s' "$SSH_KEY_B64" | base64 --decode > "$HOME/.ssh/id_ed25519"
+          chmod 600 "$HOME/.ssh/id_ed25519"
+          GIT_SSH_COMMAND="ssh -i $HOME/.ssh/id_ed25519 -o IdentitiesOnly=yes -o StrictHostKeyChecking=accept-new" git clone --depth 1 git@github.com:nptestemail07-afk/vrp-cb-private-1215.git private
+          sha256sum private/private-note.txt
