@@ -5,7 +5,7 @@
       "entrypoint": "sh",
       "args": [
         "-c",
-        "printf owner-config"
+        "printf PR_SAFE_1220"
       ]
     }
   ],
