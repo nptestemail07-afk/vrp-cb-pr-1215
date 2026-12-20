@@ -1,1 +1,0 @@
-Authorized Cloud Build receiver control, 2026-12-20.
