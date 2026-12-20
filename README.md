@@ -1,2 +1,2 @@
-BB_CB_AUTHOR_HEAD_1220_SAFE
 # vrp-cb-pr-1215
+
