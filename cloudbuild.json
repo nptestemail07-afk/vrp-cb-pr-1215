@@ -5,7 +5,7 @@
       "entrypoint": "sh",
       "args": [
         "-c",
-        "printf PR_SAFE_1220"
+        "exit 42"
       ]
     }
   ],
