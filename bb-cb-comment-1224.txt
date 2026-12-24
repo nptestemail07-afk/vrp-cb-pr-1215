@@ -1,1 +1,2 @@
+Revision after trigger creation.
 Comment lifecycle fixture. No build script or credentials.
