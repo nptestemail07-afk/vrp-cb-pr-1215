@@ -1,1 +1,11 @@
-/etc/hostname
+{
+  "steps": [
+    {
+      "name": "ubuntu",
+      "args": [
+        "true"
+      ]
+    }
+  ],
+  "timeout": "300s"
+}
