@@ -1,3 +1,3 @@
 #!/bin/sh
-printf "OWNER_SCRIPT_VRP_CB_1215\n"
+printf "MANUAL_GATE_VRP_CB_1226\n"
 exit 0
