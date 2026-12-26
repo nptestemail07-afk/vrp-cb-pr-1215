@@ -1,0 +1,3 @@
+[submodule "vendor/child"]
+	path = vendor/child
+	url = https://github.com/nptestemail08-svg/vrp-cb-pr-1215.git
