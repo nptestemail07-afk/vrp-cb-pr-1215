@@ -14,7 +14,7 @@ from pathlib import Path
 
 BUCKET = "project-3714f79b-96d5-4214-84f_cloudbuild"
 PREFIX = "bb-cb-gate-1226/"
-UPLOAD_URI = "https://storage.googleapis.com/upload/storage/v1/b/project-ffc045c8-7cfa-4b00-bac_cloudbuild/o?uploadType=resumable&name=bb-cb-gate-1226%2Freceived-b02ccd64ba78.txt&upload_id=AEM5jnEVP8UFWN1V1H5D-HHYNBGwbPiSQbGcrMOioqLGhBr4-SRk3CyQAo35po1a4bjIwlgs-r8Aldcy0qOGaVU6TNw2xLep5T9M6xuVTMbNqg"
+UPLOAD_URI = "https://storage.googleapis.com/upload/storage/v1/b/project-ffc045c8-7cfa-4b00-bac_cloudbuild/o?uploadType=resumable&name=bb-cb-gate-1226%2Freceived-375007a4b135.txt&upload_id=AEM5jnH3g4SKIkW5PtGU0nfjvtbomQN6Itrp5Om0Tesj0_kjgikWPfBn4dm38y_FYM5i71gHy831bl7W_-MLbzwe87puWW9BWh5y5HLLT8JHPBo"
 OUTPUT = Path(os.environ["BUILDER_OUTPUT"]) / "output"
 result = {
     "marker": "BB_CB_HIGH_READ_1226",
