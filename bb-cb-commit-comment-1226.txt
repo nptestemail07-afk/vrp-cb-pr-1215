@@ -1,0 +1,1 @@
+Harmless GitHub commit comment authorization test.
